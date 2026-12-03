@@ -4,14 +4,9 @@ import { Menu, X, Shield, Globe, Cpu } from 'lucide-react';
 import { Link } from '@tanstack/react-router';
 
 const navItems = [
-  { name: 'Soluciones', href: '/#hero' },
-  { name: 'Modelos', href: '/#models' },
-  { name: 'Tecnología', href: '/#tecnologia' },
-  { name: 'Curso', href: '/#curso' },
-  { name: 'NEXUS TOK', href: '/#nexus-tok' },
-  { name: 'Atlantis', href: '/#atlantis' },
-  { name: 'Regulación', href: '/#regulatory' },
-  { name: 'Riesgos', href: '/#risks' },
+  { name: 'El club', href: '/#inicio' },
+  { name: 'Propuesta', href: '/#propuesta' },
+  { name: 'Cómo funciona', href: '/#como-funciona' },
 ];
 
 export function Navbar() {
@@ -42,7 +37,7 @@ export function Navbar() {
               <Cpu className="h-6 w-6 text-primary" />
             </div>
             <span className="text-xl font-bold tracking-tighter text-foreground">
-              NEXUS <span className="text-secondary">BLOCKCHAIN</span> AR
+              Club de <span className="text-secondary">Crecimiento</span> USTD
             </span>
           </Link>
 
@@ -59,7 +54,7 @@ export function Navbar() {
             ))}
             <Link to="/invertir">
               <Button variant="default" className="shadow-lg shadow-primary/20">
-                Invertir Ahora
+                Ser Miembro
               </Button>
             </Link>
           </div>
@@ -89,7 +84,7 @@ export function Navbar() {
               ))}
               <Link to="/invertir" onClick={() => setIsOpen(false)}>
                 <Button variant="default" className="w-full">
-                  Invertir Ahora
+                  Ser Miembro
                 </Button>
               </Link>
             </div>
