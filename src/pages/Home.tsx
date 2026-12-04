@@ -58,7 +58,32 @@ export function Home() {
 
       <section id="como-funciona" className="px-5 py-24">
         <div className="container mx-auto max-w-7xl">
-          <div className="grid gap-12 lg:grid-cols-[.8fr_1.2fr]"><div><p className="text-xs font-semibold uppercase tracking-[.2em] text-primary">Cómo funciona</p><h2 className="mt-4 text-3xl font-bold tracking-tight md:text-5xl">De la curiosidad a una decisión informada.</h2><p className="mt-5 leading-7 text-muted-foreground">La membresía te acerca información y comunidad. Invertir es siempre una decisión personal y opcional.</p></div><div className="space-y-4">{steps.map(([n, title, text]) => <article key={n} className="flex gap-5 rounded-2xl border border-border/60 bg-card/50 p-5 md:p-6"><span className="font-mono text-sm text-primary">{n}</span><div><h3 className="font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-muted-foreground">{text}</p></div></article>)}</div></div>
+          <div className="grid gap-12 lg:grid-cols-[.8fr_1.2fr]">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[.2em] text-primary">Cómo funciona</p>
+              <h2 className="mt-4 text-3xl font-bold tracking-tight md:text-5xl">Un recorrido claro, desde sumarte hasta evaluar una oportunidad.</h2>
+              <p className="mt-5 leading-7 text-muted-foreground">El club conecta a personas interesadas en la economía real con empresas que buscan financiamiento. Seleccionamos y presentamos oportunidades, organizamos la información y facilitamos el diálogo; cada inversión se plantea por separado y requiere su propia estructura, documentación, contrato y proceso de pago.</p>
+              <div className="mt-8 rounded-2xl border border-primary/20 bg-primary/5 p-5">
+                <h3 className="font-semibold">El club facilita el acceso; no garantiza resultados</h3>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">La empresa emisora recibe los fondos conforme a la estructura legal y contractual de cada ronda. No se reciben fondos en nombre del club sin una estructura legal previamente definida. La membresía y cualquier beneficio de acceso no garantizan una inversión ni una rentabilidad.</p>
+              </div>
+            </div>
+            <div className="space-y-4">
+              {steps.map(([n, title, text]) => <article key={n} className="flex gap-5 rounded-2xl border border-border/60 bg-card/50 p-5 md:p-6"><span className="font-mono text-sm text-primary">{n}</span><div><h3 className="font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-muted-foreground">{text}</p></div></article>)}
+              <article className="rounded-2xl border border-border/60 bg-card/50 p-5 md:p-6">
+                <h3 className="font-semibold">¿Qué ocurre antes de presentar un proyecto?</h3>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">Se revisa quién es la empresa emisora, qué activo o negocio respalda la propuesta, para qué se usarían los fondos, cuál es el instrumento, el plazo y las condiciones económicas. El dossier también detalla riesgos, garantías cuando correspondan, documentación legal y el procedimiento de participación.</p>
+              </article>
+              <article className="rounded-2xl border border-border/60 bg-card/50 p-5 md:p-6">
+                <h3 className="font-semibold">Dos formas de participar</h3>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground"><strong>Miembro gratis:</strong> recibe contenido educativo, novedades y acceso a oportunidades abiertas o lista de espera. <strong>Socio:</strong> puede acceder anticipadamente a oportunidades, dossiers completos, reuniones, comunidad privada y actualizaciones, según los beneficios habilitados. Ser Socio no obliga a invertir ni asegura acceso a una ronda determinada.</p>
+              </article>
+              <article className="rounded-2xl border border-border/60 bg-card/50 p-5 md:p-6">
+                <h3 className="font-semibold">Una decisión independiente por oportunidad</h3>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">Si decidís avanzar, primero revisás la documentación y las advertencias, consultás tus dudas y seguís el proceso indicado para ese proyecto. La firma, el pago, la recepción de fondos y el registro de la participación se realizan bajo los términos del emisor y los contratos correspondientes. La moneda operativa prevista es USDC; las condiciones concretas se informarán en cada dossier.</p>
+              </article>
+            </div>
+          </div>
         </div>
       </section>
 
